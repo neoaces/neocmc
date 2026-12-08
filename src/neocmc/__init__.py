@@ -1,2 +1,5 @@
+from .app import setup
+
+
 def main() -> None:
-    print("Hello from neocmc!")
+    setup()
