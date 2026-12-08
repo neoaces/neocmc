@@ -7,7 +7,10 @@ authors = [
     { name = "Anzle Chavez", email = "anzlemchavez@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "gymnasium>=1.4.0",
+    "pygame>=2.6.1",
+]
 
 [project.scripts]
 neocmc = "neocmc:main"
